@@ -1,6 +1,6 @@
 # 越來越南 河內旅遊 App
 
-2026/12/19–12/27 四人（姵、淳、薇、潘）河內＋寧平之旅的手機網頁 App。部署在 GitHub Pages：
+2026/12/19–12/27 五人（姵、淳、薇、潘、璇）河內＋寧平之旅的手機網頁 App（姵 12/21–12/23 不去寧平、留在河內）。部署在 GitHub Pages：
 https://coookiepan.github.io/hanoi-trip/
 
 ## 為什麼這樣做
@@ -10,7 +10,7 @@ https://coookiepan.github.io/hanoi-trip/
 ## 技術
 - 純 HTML / CSS / JS，沒有框架、沒有打包工具、沒有 npm。改完直接 push 就上線（Pages 約 1 分鐘）。
 - PWA：`manifest.json` 加入主畫面，`sw.js` 離線快取。
-- 路由：`#/`、`#/itinerary/<day>`、`#/history`、`#/history/<id>`、`#/nearby`、`#/reading`、`#/guide`、`#/guide/<id>`、`#/place/<id>`。
+- 路由：`#/`、`#/itinerary/<day>`、`#/history`、`#/history/<id>`、`#/nearby`、`#/reading`、`#/guide`、`#/guide/<id>`、`#/place/<id>`、`#/ledger`（記帳分帳）。
 - 不要加 `type="module"`、不要拆成多個 html、不要用相對路徑跳頁。
 
 ## 檔案
@@ -26,6 +26,7 @@ https://coookiepan.github.io/hanoi-trip/
 ## data.json 結構
 ```
 trip      { title, start, end, timezone }
+ledger    { members[], rate }                    ← 記帳分帳的成員（順序要跟分帳表 G~K 欄一樣）和預設匯率
 days[]    { day, date "12/19", weekday "六", area, stay, items[] }
   items[] { time, type, title, note, status, placeId? }
             type:   交通 | 住宿 | 餐飲 | 景點 | 其他
@@ -51,7 +52,8 @@ guide     { title, notes[], parts[] }                ← 基礎知識，首頁�
 - 深色模式已處理，新增元件要同時看兩種模式
 
 ## 目前狀態與待辦
-- 行程總表：完成，與試算表 2026/10/11 版一致
+- 行程總表：完成，與試算表 2026/12/13 版一致（5 人，【姵】開頭的是姵自己在河內的行程）
+- 記帳分帳：完成。帳目存在各自手機的 localStorage（`hanoi-ledger-v1`），不上傳；結算方式跟 Google 試算表「越來越南分帳表」一樣，「複製」按鈕產生的 TSV 欄位順序對應分帳表 A~K 欄（E 欄用 INDEX 寫法的換算公式）。這個 repo 是公開的，不要把分帳表網址或實際帳目放進來
 - 附近推薦：功能完成；`places[]` 的座標是粗估，要逐一校對；營業時間多數待補
 - 歷史速查：完成，八個時期的文字整理自高夏《越南：世界史的失語者》
 - 延伸閱讀：連結已放，可再分組
@@ -66,5 +68,5 @@ python3 -m http.server 8080
 開 http://localhost:8080 。定位在 localhost 可以用，其他 http 網址不行。
 
 ## 測試
-改完至少在 iPhone Safari 和 Android Chrome 各開一次，確認五個頁面都進得去。
+改完至少在 iPhone Safari 和 Android Chrome 各開一次，確認底部六個頁面都進得去。
 不要在 LINE 內建瀏覽器測定位。
