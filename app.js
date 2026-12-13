@@ -1,5 +1,5 @@
 /* 越來越南 — 單頁 App
-   路由：#/  #/itinerary  #/itinerary/3  #/history  #/history/<id>  #/nearby  #/reading  #/guide  #/guide/<id>  #/place/<id>
+   路由：#/  #/itinerary  #/itinerary/3  #/history  #/history/<id>  #/nearby  #/reading  #/guide  #/guide/<id>  #/place/<id>  #/ledger
    所有內容都在 data.json，這支程式只負責畫出來。 */
 (function () {
   'use strict';
@@ -90,7 +90,7 @@
           <span class="chip">${esc(day.area)}${day.stay ? ' · 住 ' + esc(day.stay) : ''}</span></a>`
       : h`<a class="balance" href="#/itinerary"><span class="pill">2026</span>
           <div class="label">出發倒數</div><div class="big">${countdown()}<small> 天</small></div>
-          <span class="chip">12/19（六）～12/27（日） · 8 晚 9 天 · 4 人</span></a>`;
+          <span class="chip">12/19（六）～12/27（日） · 8 晚 9 天 · 5 人</span></a>`;
     var next = '';
     if (day) {
       next = '<div class="section-title">今天的行程</div>' + day.items.slice(0, 4).map(itemHTML).join('') +
@@ -106,7 +106,17 @@
         <a class="tile coral" href="#/reading">${ARROW_IN}<div><div class="name">延伸閱讀 ${GO}</div><div class="desc">大家找到的文章</div></div></a>
       </div>
       ${guideTile()}
+      ${ledgerTile()}
       ${next}`;
+  }
+  function ledgerTile() {
+    if (!DATA.ledger) return '';
+    var s = ledgerLoad(), r = settle(s);
+    return h`<a class="wide ledger-tile" href="#/ledger">
+      <div class="wide-main">
+        <div><div class="name">記帳分帳 ${GO}</div><div class="desc">${s.entries.length ? '這支手機記了 ' + s.entries.length + ' 筆，共 NT$ ' + fmt(r.total) : '誰付的、誰要分，記完直接算出怎麼轉帳'}</div></div>
+        <svg class="book" viewBox="0 0 24 24" fill="currentColor"><path d="M4 5a2 2 0 0 1 2-2h11v4h2a1 1 0 0 1 1 1v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zm2 0v.5c0 .3.2.5.5.5H15V5zm11 8a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/></svg>
+      </div></a>`;
   }
   function guideTile() {
     if (!DATA.guide) return '';
@@ -428,6 +438,191 @@
   }
 
   // ---------- 路由 ----------
+  // ---------- 記帳分帳 ----------
+  // 記錄只存在這支手機（localStorage）。結算方式跟 Google 試算表「分帳表」一樣：
+  // 每人淨額＝自己墊的錢－自己該分攤的錢，再由欠最多的人付給被欠最多的人，直到結清。
+  var LEDGER_KEY = 'hanoi-ledger-v1';
+  function ledgerMembers() { return (DATA.ledger && DATA.ledger.members) || []; }
+  function ledgerLoad() {
+    var s = null;
+    try { s = JSON.parse(localStorage.getItem(LEDGER_KEY)); } catch (e) {}
+    if (!s || !Array.isArray(s.entries)) s = { entries: [] };
+    if (!(s.rate > 0)) s.rate = (DATA.ledger && DATA.ledger.rate) || 0.0014;
+    return s;
+  }
+  function ledgerSave(s) {
+    try { localStorage.setItem(LEDGER_KEY, JSON.stringify(s)); return true; }
+    catch (e) { toast('存不進這支手機，可能是無痕模式'); return false; }
+  }
+  function twd(e, rate) { return e.cur === 'VND' ? e.amount * rate : e.amount; }
+  function fmt(n) { return Math.round(n).toLocaleString('en-US'); }
+  function settle(s) {
+    var ms = ledgerMembers(), paid = {}, owe = {}, net = {}, total = 0;
+    ms.forEach(function (m) { paid[m] = 0; owe[m] = 0; });
+    s.entries.forEach(function (e) {
+      var v = twd(e, s.rate), sh = e.share.filter(function (m) { return m in owe; });
+      total += v;
+      if (e.payer in paid) paid[e.payer] += v;
+      sh.forEach(function (m) { owe[m] += v / sh.length; });
+    });
+    ms.forEach(function (m) { net[m] = paid[m] - owe[m]; });
+    var bal = ms.map(function (m) { return { m: m, v: net[m] }; }), moves = [];
+    for (var k = 0; k < ms.length * 2; k++) {
+      bal.sort(function (a, b) { return a.v - b.v; });
+      var lo = bal[0], hi = bal[bal.length - 1];
+      if (!lo || lo.v > -0.5 || hi.v < 0.5) break;
+      var x = Math.min(hi.v, -lo.v);
+      moves.push({ from: lo.m, to: hi.m, v: x });
+      lo.v += x; hi.v -= x;
+    }
+    return { paid: paid, owe: owe, net: net, total: total, moves: moves };
+  }
+  function ledgerTSV(entries) {
+    var ms = ledgerMembers();
+    // E 欄是試算表的換算公式，用 INDEX 寫法貼到哪一列都算得對
+    var E = '=IF(INDEX(D:D,ROW())="","",IF(INDEX(C:C,ROW())="VND",INDEX(D:D,ROW())*$R$17,INDEX(D:D,ROW())))';
+    return entries.map(function (e) {
+      var clean = function (t) { return String(t).replace(/[\t\n\r]/g, ' '); };
+      return [clean(e.date), clean(e.name), e.cur, e.amount, E, e.payer].concat(ms.map(function (m) { return e.share.indexOf(m) >= 0 ? 1 : ''; })).join('\t');
+    }).join('\n');
+  }
+  function copyText(t, done) {
+    function fallback() {
+      var ta = document.createElement('textarea'); ta.value = t; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select(); var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta); done(ok);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function () { done(true); }, fallback);
+    else fallback();
+  }
+
+  function renderLedger() {
+    setTitle('記帳分帳', true);
+    var s = ledgerLoad(), ms = ledgerMembers(), r = settle(s);
+    var n = hanoiNow(), defDate = n.m + '/' + n.d;
+    var form = view.dataset.ledgerForm ? JSON.parse(view.dataset.ledgerForm) : null;
+    var payer = (form && form.payer) || ms[0], share = (form && form.share) || ms.slice(), cur = (form && form.cur) || 'VND';
+    var unsynced = s.entries.filter(function (e) { return !e.copied; });
+
+    var nets = ms.map(function (m) {
+      var v = r.net[m], cls = v > 0.5 ? 'pos' : v < -0.5 ? 'neg' : '';
+      return h`<div class="lg-net ${cls}"><b>${esc(m)}</b><span>${v > 0.5 ? '+' : ''}${Math.abs(v) < 0.5 ? '0' : fmt(v)}</span></div>`;
+    }).join('');
+    var moves = r.moves.length
+      ? r.moves.map(function (x) { return h`<li><b>${esc(x.from)}</b> 給 <b>${esc(x.to)}</b><span>NT$ ${fmt(x.v)}<small>約 ${fmt(x.v / s.rate)} 盾</small></span></li>`; }).join('')
+      : '<li class="empty">目前不用轉帳</li>';
+    var list = s.entries.slice().reverse().map(function (e) {
+      var who = e.share.length === ms.length ? '大家分' : e.share.join('、') + ' 分';
+      return h`<div class="lg-entry">
+        <div><div class="title">${esc(e.name)}</div>
+          <div class="meta">${esc(e.date)} · ${esc(e.payer)} 付 · ${esc(who)}${e.copied ? ' · 已複製' : ''}</div></div>
+        <div class="amt">${e.cur === 'VND' ? fmt(e.amount) + ' 盾' : 'NT$ ' + fmt(e.amount)}<small>NT$ ${fmt(twd(e, s.rate))}</small></div>
+        <button class="lg-del" data-id="${esc(e.id)}" aria-label="刪除"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 3h6l1 2h4v2H4V5h4zm-3 6h12l-1 12H7z"/></svg></button>
+      </div>`;
+    }).join('');
+
+    view.innerHTML = h`
+      <div class="lg-sum">
+        <div class="label">總支出（這支手機記的）</div>
+        <div class="big">NT$ ${fmt(r.total)}</div>
+        <div class="lg-nets">${nets}</div>
+        <div class="lg-sub">怎麼轉帳</div>
+        <ul class="lg-moves">${moves}</ul>
+      </div>
+
+      <form class="lg-form card" id="lg-form" autocomplete="off">
+        <div class="section-title" style="margin-top:4px">記一筆</div>
+        <label>花在哪裡<input name="name" required maxlength="40" placeholder="例如 Grab、午餐、門票" value="${esc(form ? form.name : '')}"></label>
+        <div class="lg-row">
+          <label class="grow">金額<input name="amount" required inputmode="decimal" placeholder="${cur === 'VND' ? '例如 250000' : '例如 300'}" value="${esc(form ? form.amount : '')}"></label>
+          <label>日期<input name="date" maxlength="10" value="${esc(form ? form.date : defDate)}"></label>
+        </div>
+        <div class="lg-label">幣別</div>
+        <div class="lg-chips" data-group="cur">${['VND', 'TWD'].map(function (c) { return h`<button type="button" data-v="${c}" class="${c === cur ? 'on' : ''}">${c === 'VND' ? '越南盾' : '台幣'}</button>`; }).join('')}</div>
+        <div class="lg-label">誰付的</div>
+        <div class="lg-chips" data-group="payer">${ms.map(function (m) { return h`<button type="button" data-v="${esc(m)}" class="${m === payer ? 'on' : ''}">${esc(m)}</button>`; }).join('')}</div>
+        <div class="lg-label">誰要分<button type="button" class="lg-all" id="lg-all">${share.length === ms.length ? '全不選' : '全選'}</button></div>
+        <div class="lg-chips multi" data-group="share">${ms.map(function (m) { return h`<button type="button" data-v="${esc(m)}" class="${share.indexOf(m) >= 0 ? 'on' : ''}">${esc(m)}</button>`; }).join('')}</div>
+        <button class="btn lime lg-add" type="submit">記下來</button>
+      </form>
+
+      <div class="section-title">帳目（${s.entries.length} 筆）</div>
+      ${list || '<p class="notice">還沒有帳目。上面記一筆就會出現在這裡。</p>'}
+
+      <div class="section-title">合併到分帳表</div>
+      <p class="notice">記錄只存在這支手機，別人看不到。要跟大家合在一起，按下面的按鈕複製，到 Google 試算表「越來越南分帳表」點 A 欄第一個空白格貼上，幣別、台幣、墊錢的人和分攤的人都會對好欄位。</p>
+      <div class="btnrow">
+        <button class="btn" id="lg-copy-new"${unsynced.length ? '' : ' disabled'}>複製還沒貼的 ${unsynced.length} 筆</button>
+        <button class="btn ghost" id="lg-copy-all"${s.entries.length ? '' : ' disabled'}>複製全部</button>
+      </div>
+      <div class="lg-rate card">
+        <label>匯率：1 越南盾＝<input id="lg-rate" inputmode="decimal" value="${s.rate}"> 台幣</label>
+        <div class="meta">跟分帳表 R17 用同一個數字，結算才會一樣。</div>
+      </div>
+      <div class="btnrow" style="margin-bottom:12px"><button class="btn ghost sm" id="lg-clear"${s.entries.length ? '' : ' disabled'}>清空這支手機的帳目</button></div>`;
+
+    var f = document.getElementById('lg-form');
+    function readForm() {
+      var g = function (grp) { return [].map.call(f.querySelectorAll('[data-group="' + grp + '"] .on'), function (b) { return b.dataset.v; }); };
+      return { name: f.elements['name'].value, amount: f.elements['amount'].value, date: f.elements['date'].value, cur: g('cur')[0] || 'VND', payer: g('payer')[0] || ms[0], share: g('share') };
+    }
+    f.querySelectorAll('.lg-chips').forEach(function (box) {
+      box.onclick = function (ev) {
+        var b = ev.target.closest('button'); if (!b) return;
+        if (box.classList.contains('multi')) b.classList.toggle('on');
+        else box.querySelectorAll('button').forEach(function (x) { x.classList.toggle('on', x === b); });
+        if (box.dataset.group === 'cur') f.elements['amount'].placeholder = b.dataset.v === 'VND' ? '例如 250000' : '例如 300';
+        if (box.dataset.group === 'share') document.getElementById('lg-all').textContent = box.querySelectorAll('.on').length === ms.length ? '全不選' : '全選';
+      };
+    });
+    document.getElementById('lg-all').onclick = function () {
+      var bs = f.querySelectorAll('[data-group="share"] button'), allOn = [].every.call(bs, function (b) { return b.classList.contains('on'); });
+      bs.forEach(function (b) { b.classList.toggle('on', !allOn); });
+      this.textContent = allOn ? '全選' : '全不選';
+    };
+    f.onsubmit = function (ev) {
+      ev.preventDefault();
+      var v = readForm(), amt = parseFloat(String(v.amount).replace(/[,\s]/g, ''));
+      if (!v.name.trim()) return toast('寫一下花在哪裡');
+      if (!(amt > 0)) return toast('金額要是大於 0 的數字');
+      if (!v.share.length) return toast('至少選一個人分');
+      s.entries.push({ id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), date: v.date.trim() || defDate, name: v.name.trim(), cur: v.cur, amount: amt, payer: v.payer, share: v.share });
+      if (ledgerSave(s)) {
+        view.dataset.ledgerForm = JSON.stringify({ name: '', amount: '', date: v.date, cur: v.cur, payer: v.payer, share: v.share });
+        renderLedger(); toast('記好了');
+        view.dataset.ledgerForm = '';
+      }
+    };
+    view.querySelectorAll('.lg-del').forEach(function (b) {
+      b.onclick = function () {
+        var e = s.entries.find(function (x) { return x.id === b.dataset.id; });
+        if (!e || !confirm('刪掉「' + e.name + '」這筆？')) return;
+        view.dataset.ledgerForm = JSON.stringify(readForm());
+        s.entries = s.entries.filter(function (x) { return x !== e; });
+        ledgerSave(s); renderLedger(); view.dataset.ledgerForm = '';
+      };
+    });
+    function doCopy(entries, markCopied) {
+      copyText(ledgerTSV(entries), function (ok) {
+        if (!ok) return toast('這個瀏覽器不讓複製，換 Safari 或 Chrome 試試');
+        if (markCopied) { entries.forEach(function (e) { e.copied = true; }); ledgerSave(s); view.dataset.ledgerForm = JSON.stringify(readForm()); renderLedger(); view.dataset.ledgerForm = ''; }
+        toast('複製好了，到分帳表 A 欄空白格貼上');
+      });
+    }
+    document.getElementById('lg-copy-new').onclick = function () { doCopy(unsynced, true); };
+    document.getElementById('lg-copy-all').onclick = function () { doCopy(s.entries, true); };
+    document.getElementById('lg-rate').onchange = function () {
+      var v = parseFloat(this.value);
+      if (!(v > 0)) { this.value = s.rate; return toast('匯率要是大於 0 的數字'); }
+      s.rate = v; ledgerSave(s); view.dataset.ledgerForm = JSON.stringify(readForm()); renderLedger(); view.dataset.ledgerForm = '';
+    };
+    document.getElementById('lg-clear').onclick = function () {
+      if (!confirm('清空這支手機上的 ' + s.entries.length + ' 筆帳目？清掉就找不回來了。')) return;
+      s.entries = []; ledgerSave(s); renderLedger();
+    };
+  }
+
   function route() {
     var hash = location.hash.replace(/^#\/?/, '');
     var parts = hash.split('/');
@@ -443,6 +638,7 @@
       case 'reading': return renderReading();
       case 'guide': return parts[1] ? renderGuideSection(parts[1]) : renderGuide();
       case 'place': return renderPlace(parts[1]);
+      case 'ledger': return renderLedger();
       default: location.hash = '#/';
     }
   }

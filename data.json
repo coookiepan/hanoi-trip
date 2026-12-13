@@ -5,6 +5,16 @@
   "end": "2026-12-27",
   "timezone": "Asia/Ho_Chi_Minh"
  },
+ "ledger": {
+  "members": [
+   "潘",
+   "薇",
+   "姵",
+   "淳",
+   "璇"
+  ],
+  "rate": 0.0014
+ },
  "days": [
   {
    "day": 1,
@@ -17,21 +27,21 @@
      "time": "12:10–14:10",
      "type": "交通",
      "title": "去程班機 桃園 → 河內",
-     "note": "桃園第一航廈 → 內排機場，A321，飛行 3 小時。手提 7 kg、託運 20 kg",
+     "note": "桃園第一航廈 → 內排機場，A321，飛行 3 小時｜手提 7 公斤（56×36×23 cm），託運 20 公斤。電子簽證要先辦好",
      "status": "已訂"
     },
     {
      "time": "14:30–16:00",
      "type": "交通",
      "title": "內排機場 → 市區住宿",
-     "note": "Grab 20–30 萬盾／車（約 NT$260–390），40–60 分；86 號公車 4.5 萬盾／人",
+     "note": "Grab 約 40–60 分，20–30 萬盾／車（約 NT$260–390）；86 號公車約 60 分，4.5 萬盾／人｜Grab 不要讓司機等。預估以 Grab 上限 4 人平分計",
      "status": "固定"
     },
     {
      "time": "下午",
      "type": "住宿",
      "title": "入住 Gerbera Living Space",
-     "note": "15 Ng. Châu Long, Quán Thánh, Ba Đình｜14:00 入住、11:00 退房",
+     "note": "15 Ng. Châu Long, Quán Thánh, Ba Đình｜14:00 入住、11:00 退房｜離老城區較遠",
      "status": "已訂",
      "placeId": "gerbera-1"
     },
@@ -39,16 +49,30 @@
      "time": "下午",
      "type": "其他",
      "title": "換錢",
-     "note": "面額很多，看小數點前面比較清楚",
+     "note": "Vàng bạc Mạnh Quang，換匯一條街、匯率划算；附近店家多為 08:00–18:00｜從住宿叫車約 9 分｜面額很多，看小數點前面比較清楚",
      "status": "固定"
+    },
+    {
+     "time": "下午",
+     "type": "其他",
+     "title": "Đông Vui",
+     "note": "週六 14:00–17:00、週日 09:00–17:00，只收現金｜淳想要的燈可能在這裡買；有喜歡的可以先留，最後幾天再來拿",
+     "status": "選項"
     },
     {
      "time": "晚上",
      "type": "餐飲",
      "title": "晚餐：Pizza 4P's",
-     "note": "分店很多，12 月初訂位（淳）",
+     "note": "12 月初訂位（淳訂）｜群組 Doc 寫訂在 Lotte Center 17:00，試算表還是未訂",
      "status": "未訂",
      "placeId": "pizza-4ps"
+    },
+    {
+     "time": "晚上",
+     "type": "景點",
+     "title": "西湖散步",
+     "note": "群組 Doc 打了問號，看當天體力",
+     "status": "選項"
     }
    ]
   },
@@ -70,7 +94,7 @@
      "time": "整天",
      "type": "景點",
      "title": "河內城區 tour",
-     "note": "老城區、胡志明陵寢、火爐監獄（淳寄信約）。陵寢開放時間與服裝規定出發前確認",
+     "note": "老城區、胡志明陵寢、火爐監獄（淳寄信約）｜9:00 出門。陵寢約 1.5 小時，要排隊安檢、穿著端莊；火爐監獄約 1.5 小時，08:00–17:00｜陵寢冬季 08:00–11:00，週末可能到 11:30，週一、五休（12/13 查過）",
      "status": "未訂",
      "placeId": "hoa-lo"
     },
@@ -82,11 +106,19 @@
      "status": "未訂"
     },
     {
+     "time": "下午",
+     "type": "景點",
+     "title": "老城區",
+     "note": "群組 Doc 排在城區 tour 之後",
+     "status": "選項",
+     "placeId": "old-quarter"
+    },
+    {
      "time": "晚上",
      "type": "餐飲",
      "title": "晚餐：Red Bean Ma May",
-     "note": "11/20 開始可訂位（薇）",
-     "status": "未訂",
+     "note": "訂 18:30，5 人（薇訂）｜可刷卡，吃完直接回住宿，隔天要早起",
+     "status": "已訂",
      "placeId": "red-bean"
     }
    ]
@@ -95,21 +127,21 @@
    "day": 3,
    "date": "12/21",
    "weekday": "一",
-   "area": "寧平",
-   "stay": "寧平住宿（Tam Cốc）",
+   "area": "寧平（姵留河內）",
+   "stay": "寧平住宿（Tam Cốc）・姵住河內",
    "items": [
     {
      "time": "早上",
      "type": "住宿",
      "title": "退房",
-     "note": "8:00 的火車，要提早出門",
+     "note": "11:00 前退房；8:00 的火車要提早出門｜群組 Doc：7:00 出門，行李可能先寄放",
      "status": "固定"
     },
     {
      "time": "08:00–10:13",
      "type": "交通",
      "title": "SE5 火車 河內 → 寧平",
-     "note": "Vexere App 電子車票；車票 PDF 印出來或 QR Code 截圖存手機（淳印）",
+     "note": "約 2 小時 13 分，Vexere App 電子車票｜車票 PDF 印出來，或 QR Code 截圖存手機（淳印車票）",
      "status": "未訂"
     },
     {
@@ -117,7 +149,7 @@
      "type": "住宿",
      "title": "寧平住宿 寄放行李／入住",
      "note": "Đội 1 Văn Lâm, Ninh Hải, Hoa Lư（薇訂）",
-     "status": "未訂"
+     "status": "已訂"
     },
     {
      "time": "中午",
@@ -151,11 +183,46 @@
      "placeId": "hang-mua"
     },
     {
+     "time": "下午",
+     "type": "景點",
+     "title": "遊船",
+     "note": "",
+     "status": "選項"
+    },
+    {
      "time": "晚上",
      "type": "餐飲",
      "title": "晚餐",
      "note": "",
      "status": "未訂"
+    },
+    {
+     "time": "11:00",
+     "type": "住宿",
+     "title": "【姵】Gerbera Living Space 退房",
+     "note": "姵不去寧平，12/21–12/23 留在河內",
+     "status": "固定"
+    },
+    {
+     "time": "中午",
+     "type": "餐飲",
+     "title": "【姵】午餐：Bánh Cuốn Nóng Gia Truyền - Anh Dương",
+     "note": "06:30–23:30",
+     "status": "選項"
+    },
+    {
+     "time": "下午",
+     "type": "餐飲",
+     "title": "【姵】咖啡：Tranquil Books & Coffee",
+     "note": "Ba Đình",
+     "status": "選項"
+    },
+    {
+     "time": "14:00",
+     "type": "住宿",
+     "title": "【姵】入住姵的 Airbnb（Ba Đình）",
+     "note": "14:00 入住、12:00 退房，可以提前寄放行李",
+     "status": "已訂"
     }
    ]
   },
@@ -163,8 +230,8 @@
    "day": 4,
    "date": "12/22",
    "weekday": "二",
-   "area": "寧平",
-   "stay": "寧平住宿（Tam Cốc）",
+   "area": "寧平（姵留河內）",
+   "stay": "寧平住宿（Tam Cốc）・姵住河內",
    "items": [
     {
      "time": "早上",
@@ -193,6 +260,13 @@
      "title": "晚餐",
      "note": "",
      "status": "未訂"
+    },
+    {
+     "time": "中午",
+     "type": "餐飲",
+     "title": "【姵】午餐（留在河內）",
+     "note": "",
+     "status": "未訂"
     }
    ]
   },
@@ -214,14 +288,14 @@
      "time": "10:00–12:00",
      "type": "交通",
      "title": "Daiichi Travel 巴士 寧平 → 河內",
-     "note": "上車 Lapis Tam Coc Restaurant｜下車 172 Tran Quang Khai｜用 WhatsApp 確認上下車地點（淳）",
+     "note": "Limousine 11 人座，約 2 小時｜上車 Lapis Tam Coc Restaurant｜下車 172 Tran Quang Khai，走到 Gerbera 2 約 5 分｜用 WhatsApp 跟業者確認上下車地點（淳確認）",
      "status": "未訂"
     },
     {
      "time": "12:00–13:00",
      "type": "住宿",
      "title": "Gerbera 2 寄放行李／入住",
-     "note": "21 Hàng Đậu, Đồng Xuân, Hoàn Kiếm｜14:00 入住、11:00 退房",
+     "note": "21 Hàng Đậu, Đồng Xuân, Hoàn Kiếm｜14:00 入住、11:00 退房｜規劃文件寫這間訂 12/24–12/27，12/23 這晚要確認",
      "status": "已訂",
      "placeId": "gerbera-2"
     },
@@ -236,7 +310,7 @@
      "time": "13:00–16:30",
      "type": "景點",
      "title": "越南軍事歷史博物館",
-     "note": "時間可能來不及，先確認開放時間與車程",
+     "note": "08:00–11:30、13:00–16:30，週一、五休，門票 4 萬盾｜開車約 40 分、公車約 46 分｜時間可能來不及；群組 Doc 在討論改到 12/26（週六有開），這天下午改逛老城區",
      "status": "選項",
      "placeId": "military-museum"
     },
@@ -244,8 +318,15 @@
      "time": "晚上",
      "type": "餐飲",
      "title": "晚餐",
-     "note": "",
+     "note": "候選：6B P. Đường Thành 鱧魚鍋，套餐每人約 18 萬盾，10:30–14:30、17:00–21:00，通常可刷卡",
      "status": "未訂"
+    },
+    {
+     "time": "11:30",
+     "type": "住宿",
+     "title": "【姵】退房，到 Gerbera 2 跟大家會合",
+     "note": "叫車約 11 分到 Gerbera 2 寄放行李，再走約 5 分跟大家會合",
+     "status": "固定"
     }
    ]
   },
@@ -267,14 +348,14 @@
      "time": "早上",
      "type": "景點",
      "title": "逛街買禮物",
-     "note": "晚上交換禮物用",
+     "note": "晚上交換禮物用；候選店家看附近推薦的逛街",
      "status": "選項"
     },
     {
      "time": "中午",
      "type": "餐飲",
      "title": "午餐：La Badiane（法餐）",
-     "note": "米其林推薦，午餐約 NT$1,000 多／人，可用 Facebook 預約（姵）",
+     "note": "米其林推薦（無星），約 NT$1,000 多／人（姵訂）｜13:30 最後點餐，可以待到 14:30，可刷卡｜用 Facebook 預約。大家的點餐在試算表「補充資料」分頁",
      "status": "未訂",
      "placeId": "la-badiane"
     },
@@ -283,13 +364,14 @@
      "type": "景點",
      "title": "老城區",
      "note": "",
-     "status": "選項"
+     "status": "選項",
+     "placeId": "old-quarter"
     },
     {
      "time": "19:00",
      "type": "景點",
      "title": "火車街",
-     "note": "火車通過時間出發前再確認；和彌撒時間可能衝突",
+     "note": "19:00 抵達｜火車時間出發前再確認，可能和彌撒衝突（12/13 查過：下午約 15:15–15:30 一班，其他多在 18:00 後，今年 2 月起減班）",
      "status": "選項",
      "placeId": "train-street"
     },
@@ -297,14 +379,14 @@
      "time": "晚上",
      "type": "餐飲",
      "title": "晚餐",
-     "note": "",
+     "note": "候選：米其林雞肉河粉 Phở Gà Nguyệt，點乾拌，06:30–00:00，只收現金",
      "status": "未訂"
     },
     {
      "time": "晚上",
      "type": "景點",
      "title": "聖若瑟大教堂 平安夜彌撒",
-     "note": "近一點再查彌撒時間表",
+     "note": "群組 Doc 排 19:00，近一點再查彌撒時間表｜人很多，提早到、不要騎車",
      "status": "選項",
      "placeId": "st-joseph"
     },
@@ -312,7 +394,7 @@
      "time": "晚上",
      "type": "其他",
      "title": "交換禮物",
-     "note": "回住宿進行",
+     "note": "回住宿進行，可以買炒泡麵回住宿吃",
      "status": "固定"
     }
    ]
@@ -335,14 +417,14 @@
      "time": "整天",
      "type": "其他",
      "title": "聖誕節（行程待排）",
-     "note": "下面是從潘的清單挑的候選",
+     "note": "下面四個是從潘的清單挑的候選",
      "status": "選項"
     },
     {
      "time": "",
      "type": "景點",
      "title": "昇龍皇城",
-     "note": "中國統治到多王朝獨立",
+     "note": "中國殖民到多王朝獨立的歷史",
      "status": "選項",
      "placeId": "thang-long"
     },
@@ -374,7 +456,7 @@
      "time": "中午",
      "type": "餐飲",
      "title": "午餐",
-     "note": "候選：Pho 10 Ly Quoc Su",
+     "note": "候選：Pho 10 Ly Quoc Su（米其林推薦河粉）",
      "status": "未訂",
      "placeId": "pho-10"
     },
@@ -404,8 +486,8 @@
     {
      "time": "",
      "type": "餐飲",
-     "title": "椰子咖啡：Cộng Cà Phê",
-     "note": "116 P. Cầu Gỗ",
+     "title": "椰子咖啡：Cộng Cà Phê（Cau Go 店）",
+     "note": "116 P. Cầu Gỗ, Hoàn Kiếm",
      "status": "選項",
      "placeId": "cong-caphe"
     },
@@ -413,14 +495,14 @@
      "time": "",
      "type": "餐飲",
      "title": "蛋咖啡：Café Giảng",
-     "note": "39 P. Nguyễn Hữu Huân",
+     "note": "39 P. Nguyễn Hữu Huân, Hoàn Kiếm",
      "status": "選項",
      "placeId": "cafe-giang"
     },
     {
      "time": "",
      "type": "餐飲",
-     "title": "GAD8 COFFEE & STUDIO",
+     "title": "潮潮咖啡廳：GAD8 COFFEE & STUDIO",
      "note": "",
      "status": "選項"
     },
@@ -428,7 +510,7 @@
      "time": "",
      "type": "餐飲",
      "title": "越南甜點：Chè Lộc Tài",
-     "note": "76 P. Cửa Đông",
+     "note": "76 P. Cửa Đông, Hoàn Kiếm｜11:00–22:30，只收現金",
      "status": "選項",
      "placeId": "che-loc-tai"
     },
@@ -443,9 +525,16 @@
      "time": "下午",
      "type": "景點",
      "title": "三十六古街",
-     "note": "市場巷弄，時間留寬一點",
+     "note": "市場巷弄，古街很多條，時間留寬一點",
      "status": "選項",
      "placeId": "old-quarter"
+    },
+    {
+     "time": "",
+     "type": "景點",
+     "title": "同春市場 Đồng Xuân Market",
+     "note": "咖啡、巧克力、糖果比較便宜",
+     "status": "選項"
     },
     {
      "time": "晚上",
@@ -457,8 +546,15 @@
     {
      "time": "晚上",
      "type": "其他",
+     "title": "超市採購",
+     "note": "看大家需求：Lotte Mart 07:30–22:00；GO! Thăng Long 08:00–22:00",
+     "status": "選項"
+    },
+    {
+     "time": "晚上",
+     "type": "其他",
      "title": "整理行李",
-     "note": "前一晚先約好去機場的車",
+     "note": "隔天清晨的班機，前一晚先約好去機場的車",
      "status": "固定"
     }
    ]
@@ -474,14 +570,21 @@
      "time": "清晨",
      "type": "交通",
      "title": "住宿 → 內排機場",
-     "note": "Grab 約 40–60 分；出門時間照報到截止往回推",
+     "note": "Grab 約 40–60 分，20–30 萬盾／車｜群組 Doc：4:50 起床出發，約 5:35 到機場｜07:35 起飛，出門時間照報到截止時間往回推",
      "status": "固定"
+    },
+    {
+     "time": "出發前",
+     "type": "其他",
+     "title": "確認大家都有 J 卡",
+     "note": "群組 Doc 的提醒",
+     "status": "未訂"
     },
     {
      "time": "07:35–11:10",
      "type": "交通",
      "title": "回程班機 河內 → 桃園",
-     "note": "A321，飛行 2 小時 35 分",
+     "note": "內排機場 → 桃園第一航廈，A321，飛行 2 小時 35 分",
      "status": "已訂"
     }
    ]
@@ -603,13 +706,15 @@
    "name": "越南軍事歷史博物館",
    "nameLocal": "Bảo tàng Lịch sử Quân sự Việt Nam",
    "category": "景點",
-   "lat": 21.0012,
-   "lng": 105.7583,
+   "lat": 21.0086,
+   "lng": 105.7558,
    "hours": {
-    "tue-sun": "08:00-11:30,13:00-16:30",
-    "mon": "休"
+    "tue-thu": "08:00-11:30,13:00-16:30",
+    "sat-sun": "08:00-11:30,13:00-16:30",
+    "mon": "休",
+    "fri": "休"
    },
-   "price": "免費",
+   "price": "4 萬盾",
    "intro": "2024 年新館。（內容待補）",
    "recommendedBy": "潘",
    "links": [],
@@ -715,21 +820,21 @@
   },
   {
    "id": "pizza-4ps",
-   "name": "Pizza 4P's",
+   "name": "Pizza 4P's（Lotte Center）",
    "nameLocal": "Pizza 4P's",
    "category": "小吃",
-   "lat": 21.0279,
-   "lng": 105.8521,
+   "lat": 21.0323,
+   "lng": 105.813,
    "hours": {
     "mon-sun": "10:00-22:00"
    },
    "price": "",
-   "intro": "分店很多。",
+   "intro": "分店很多。群組 Doc 寫訂在 Lotte Center 這家（54 Liễu Giai 的 Lotte Center 1、2 樓）。",
    "recommendedBy": "姵",
    "links": [
     "https://maps.app.goo.gl/K2exT92FSrkSDrCX8"
    ],
-   "area": "河內老城區"
+   "area": "Ba Đình（Lotte Center）"
   },
   {
    "id": "red-bean",
