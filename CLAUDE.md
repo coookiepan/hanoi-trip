@@ -35,7 +35,7 @@ places[]  { id, name, nameLocal, category, lat, lng, hours, price, intro, recomm
             category: 景點 | 小吃 | 逛街 | 住宿（住宿不會出現在附近推薦）
             hours:    {"mon-sun":"08:00-17:00"} 或 {"mon-sat":"11:30-14:00,18:00-22:00","sun":"休"}
 history[] { id, era, years, title, subtitle, takeaway, body, sites[] }
-            body:   Markdown，app.js 認 ### 小標、**粗體**、`程式碼`、> 引用、- 與 1. 清單（可縮排）、| 表格 |、``` 區塊、網址、⚠
+            body:   Markdown，app.js 認 ### 小標、**粗體**、`程式碼`、> 引用、- 與 1. 清單（可縮排）、| 表格 |、``` 區塊、網址、⚠、[[vi:越南語]]（後面多一顆喇叭，點了用手機越南語語音唸，沒有越南語語音就開 Google 翻譯）
             sites[] { name, nameVn, note, offCity?, placeId? }
                     有 placeId 連到地點頁，沒有就連 Google Maps 搜尋 nameVn
 reading[] { group, items[{ title, url }] }
