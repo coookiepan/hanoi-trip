@@ -144,6 +144,10 @@ button { font: inherit; }
 .prose table, .era table { border-collapse: collapse; font-size: 12px; min-width: 100%; white-space: nowrap; }
 .prose th, .prose td, .era th, .era td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
 .prose th, .era th { font-weight: 800; background: var(--bg); }
+.sayrow { display: inline-flex; align-items: center; gap: 6px; }
+.say { flex: none; width: 26px; height: 26px; border: 0; border-radius: 999px; background: var(--purple); color: #fff; display: inline-grid; place-items: center; padding: 0; cursor: pointer; }
+.say svg { width: 15px; height: 15px; }
+.say:active { transform: scale(.92); }
 .section-title.sm { font-size: 15px; margin: 18px 0 8px; }
 .site { display: block; padding: 10px 0; border-top: 1px solid var(--line); font-size: 14px; }
 .site strong { font-weight: 800; }

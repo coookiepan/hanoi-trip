@@ -178,8 +178,34 @@
       return '<a href="' + url + '" target="_blank" rel="noopener">' + short + '</a>' + tail;
     });
     t = t.replace(/⚠\s*(出發前再確認)?/g, function (_, w) { return '<span class="warn">' + WARN_ICON + (w || '') + '</span>'; });
+    t = t.replace(/\[\[vi:([^\]]+)\]\]/g, function (_, w) { return '<span class="sayrow">' + w + '<button class="say" type="button" data-say="' + w + '" aria-label="播放發音">' + SPEAKER_ICON + '</button></span>'; });
     return t;
   }
+
+  // 越南語發音：用手機內建的越南語語音唸；手機沒有越南語語音就開 Google 翻譯，按裡面的喇叭聽
+  var SPEAKER_ICON = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>';
+  function viVoice() {
+    if (!('speechSynthesis' in window)) return null;
+    var vs = speechSynthesis.getVoices();
+    return vs.find(function (v) { return /^vi([-_]|$)/i.test(v.lang); }) || null;
+  }
+  if ('speechSynthesis' in window) { speechSynthesis.getVoices(); speechSynthesis.onvoiceschanged = function () { speechSynthesis.getVoices(); }; }
+  function sayVi(text) {
+    var v = viVoice();
+    if (!v) {
+      window.open('https://translate.google.com/?sl=vi&tl=zh-TW&op=translate&text=' + encodeURIComponent(text), '_blank', 'noopener');
+      toast('手機沒有越南語語音，改開 Google 翻譯，按喇叭聽');
+      return;
+    }
+    speechSynthesis.cancel();
+    var u = new SpeechSynthesisUtterance(text);
+    u.voice = v; u.lang = v.lang; u.rate = 0.8;
+    speechSynthesis.speak(u);
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('.say');
+    if (b) { e.preventDefault(); sayVi(b.getAttribute('data-say')); }
+  });
   function mdBlocks(lines) {
     var out = [], para = [], i = 0;
     function flush() { if (para.length) { out.push('<p>' + para.join('<br>') + '</p>'); para = []; } }
