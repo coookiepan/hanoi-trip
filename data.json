@@ -60,10 +60,10 @@
      "status": "選項"
     },
     {
-     "time": "17:00",
+     "time": "17:30",
      "type": "餐飲",
-     "title": "晚餐：Pizza 4P's（Lotte Center 分店）",
-     "note": "淳訂 17:00｜訂位寫 6 人，現在 5 人去，記得改人數",
+     "title": "晚餐：Pizza 4P's（Hoàng Thành 分店）",
+     "note": "淳訂 17:30，5 人，座位不指定｜Hoàng Thành Tower 1–2 樓，114 Mai Hắc Đế｜每天 11:00–22:00，最後點餐 21:30｜從住宿約 4–5 公里，傍晚 Grab 估計 15–25 分；Đông Vui 17:00 關門，逛完直接叫車",
      "status": "已訂",
      "placeId": "pizza-4ps"
     },
@@ -71,7 +71,7 @@
      "time": "晚上",
      "type": "景點",
      "title": "西湖散步",
-     "note": "群組 Doc 打了問號，看當天體力",
+     "note": "群組 Doc 打了問號，看當天體力｜從 Pizza 4P's 過去約 5 公里，要叫車",
      "status": "選項"
     }
    ]
@@ -891,21 +891,21 @@
   },
   {
    "id": "pizza-4ps",
-   "name": "Pizza 4P's（Lotte Center）",
-   "nameLocal": "Pizza 4P's",
+   "name": "Pizza 4P's（Hoàng Thành）",
+   "nameLocal": "114 Mai Hắc Đế, Hai Bà Trưng",
    "category": "小吃",
-   "lat": 21.0323,
-   "lng": 105.813,
+   "lat": 21.0114871,
+   "lng": 105.8507596,
    "hours": {
-    "mon-sun": "10:00-22:00"
+    "mon-sun": "11:00-22:00"
    },
    "price": "",
-   "intro": "分店很多。群組 Doc 寫訂在 Lotte Center 這家（54 Liễu Giai 的 Lotte Center 1、2 樓）。",
+   "intro": "分店很多，12/19 訂的是 Hoàng Thành Tower 1、2 樓這家。最後點餐 21:30。",
    "recommendedBy": "姵",
    "links": [
-    "https://maps.app.goo.gl/K2exT92FSrkSDrCX8"
+    "https://pizza4ps.com/in/location/924"
    ],
-   "area": "Ba Đình（Lotte Center）"
+   "area": "Hai Bà Trưng"
   },
   {
    "id": "red-bean",
