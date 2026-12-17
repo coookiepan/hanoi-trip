@@ -60,10 +60,10 @@
      "status": "選項"
     },
     {
-     "time": "17:00",
+     "time": "17:30",
      "type": "餐飲",
-     "title": "晚餐：Pizza 4P's（Lotte Center 分店）",
-     "note": "淳訂 17:00｜訂位寫 6 人，現在 5 人去，記得改人數",
+     "title": "晚餐：Pizza 4P's（Hoàng Thành 分店）",
+     "note": "淳訂 17:30，5 人，座位不指定｜Hoàng Thành Tower 1–2 樓，114 Mai Hắc Đế｜每天 11:00–22:00，最後點餐 21:30｜從住宿約 4–5 公里，傍晚 Grab 估計 15–25 分；Đông Vui 17:00 關門，逛完直接叫車",
      "status": "已訂",
      "placeId": "pizza-4ps"
     },
@@ -71,7 +71,7 @@
      "time": "晚上",
      "type": "景點",
      "title": "西湖散步",
-     "note": "群組 Doc 打了問號，看當天體力",
+     "note": "群組 Doc 打了問號，看當天體力｜從 Pizza 4P's 過去約 5 公里，要叫車",
      "status": "選項"
     }
    ]
@@ -91,18 +91,25 @@
      "status": "未訂"
     },
     {
-     "time": "整天",
+     "time": "9:00",
      "type": "景點",
-     "title": "河內城區 tour",
-     "note": "老城區、胡志明陵寢、火爐監獄（淳寄信約）｜9:00 出門。陵寢約 1.5 小時，要排隊安檢、穿著端莊；火爐監獄約 1.5 小時｜陵寢冬季平日 08:00–11:00、週末 08:00–11:30，有來源說週日可能 11:00 就關，週一、五休，免費｜火爐監獄每天 08:00–17:00，不休午，門票 5 萬盾（12/14 查證）",
-     "status": "未訂",
+     "title": "河內城區 tour（9–12、13–17）",
+     "note": "Hanoi Free Tour Guides 志工導覽，英文，半天場｜免費、小費隨意，要幫導遊付行程中的交通、門票和餐費｜官網寫下午場 14:00 出發、導遊到住宿接；你們約下午一點，以導遊回信為準（12/14 查官網）",
+     "status": "已訂"
+    },
+    {
+     "time": "早上",
+     "type": "景點",
+     "title": "胡志明陵寢・火爐監獄",
+     "note": "陵寢約 1.5 小時，要排隊安檢、穿著端莊；火爐監獄約 1.5 小時｜陵寢冬季平日 08:00–11:00、週末 08:00–11:30，有來源說週日可能 11:00 就關，週一、五休，免費｜火爐監獄每天 08:00–17:00，不休午，門票 5 萬盾（12/14 查證）",
+     "status": "選項",
      "placeId": "hoa-lo"
     },
     {
      "time": "中午",
      "type": "餐飲",
      "title": "午餐",
-     "note": "可請導遊推薦",
+     "note": "問導覽推薦",
      "status": "未訂"
     },
     {
@@ -131,10 +138,17 @@
    "stay": "寧平住宿（Tam Cốc）・姵住河內",
    "items": [
     {
+     "time": "7:10",
+     "type": "其他",
+     "title": "出門",
+     "note": "搭 8:00 的 SE5 火車",
+     "status": "固定"
+    },
+    {
      "time": "早上",
-     "type": "住宿",
-     "title": "退房",
-     "note": "11:00 前退房；8:00 的火車要提早出門｜群組 Doc：7:00 出門，行李可能先寄放",
+     "type": "交通",
+     "title": "抵達河內火車站",
+     "note": "SE 列車從 Lê Duẩn 路的主站（A 站）進站，開車前在月台閘口驗票和護照｜官方沒寫要提早多久，出門前用 Grab 看車程",
      "status": "固定"
     },
     {
@@ -285,40 +299,17 @@
      "status": "固定"
     },
     {
-     "time": "10:00–12:00",
-     "type": "交通",
-     "title": "Daiichi Travel 巴士 寧平 → 河內",
-     "note": "Limousine 11 人座，約 2 小時｜上車 Lapis Tam Coc Restaurant｜下車 172 Tran Quang Khai，走到 Gerbera 2 約 5 分｜用 WhatsApp 跟業者確認上下車地點（淳確認）",
-     "status": "未訂"
-    },
-    {
-     "time": "12:00–13:00",
-     "type": "住宿",
-     "title": "Gerbera 2 寄放行李／入住",
-     "note": "21 Hàng Đậu, Đồng Xuân, Hoàn Kiếm｜14:00 入住、11:00 退房｜規劃文件寫這間訂 12/24–12/27，12/23 這晚要確認",
-     "status": "已訂",
-     "placeId": "gerbera-2"
-    },
-    {
-     "time": "中午",
+     "time": "早上",
      "type": "餐飲",
-     "title": "午餐",
+     "title": "早餐",
      "note": "",
      "status": "未訂"
     },
     {
-     "time": "13:00–16:30",
-     "type": "景點",
-     "title": "越南軍事歷史博物館",
-     "note": "08:00–11:30、13:00–16:30，中午休館，門票 4 萬盾（12/14 查證：有部落格寫下午 13:30 才開，13:30 到最保險）｜週一、五休，各來源說法不一，但週三、週六都有開｜開車約 40 分、公車約 46 分｜群組 Doc 在討論改到 12/26，這天下午改逛老城區",
-     "status": "選項",
-     "placeId": "military-museum"
-    },
-    {
-     "time": "晚上",
-     "type": "餐飲",
-     "title": "晚餐",
-     "note": "候選：6B P. Đường Thành 鱧魚鍋，套餐每人約 18 萬盾，10:30–14:30、17:00–21:00，通常可刷卡",
+     "time": "10:00–12:00",
+     "type": "交通",
+     "title": "Daiichi Travel 巴士 寧平 → 河內",
+     "note": "Limousine 11 人座，約 2 小時｜上車 Lapis Tam Coc Restaurant｜下車 172 Tran Quang Khai，走到 Gerbera 2 約 5 分｜用 WhatsApp 跟業者確認上下車地點（淳確認）",
      "status": "未訂"
     },
     {
@@ -327,6 +318,44 @@
      "title": "【姵】退房，到 Gerbera 2 跟大家會合",
      "note": "叫車約 11 分到 Gerbera 2 寄放行李，再走約 5 分跟大家會合",
      "status": "固定"
+    },
+    {
+     "time": "12:00–13:00",
+     "type": "住宿",
+     "title": "check in：Gerbera 2",
+     "note": "21 Hàng Đậu, Đồng Xuân, Hoàn Kiếm｜14:00 入住、11:00 退房｜規劃文件寫這間訂 12/24–12/27，12/23 這晚要確認",
+     "status": "已訂",
+     "placeId": "gerbera-2"
+    },
+    {
+     "time": "中午",
+     "type": "餐飲",
+     "title": "午餐（河粉）",
+     "note": "",
+     "status": "未訂"
+    },
+    {
+     "time": "下午",
+     "type": "景點",
+     "title": "逛街買禮物",
+     "note": "晚上交換禮物用；候選在「附近推薦」的逛街，地址和營業時間在試算表「想去清單」｜沒放進地圖的幾家：Crabit Studio（79 Hàng Đào，文具）、Gói Gém（32 Hàng Bè，在地插畫）、Carpe Diem（3 Hàng Đường，蠟燭）、MAISON BAGIAN（74 Hàng Trống，香水）、Ames Studio（5 Bát Đàn）、CULCAT（貓咪商品）、Ra Riêng（7A Phan Huy Chú，工藝、冰箱貼，帶現金）｜Em meo 河內店暫停營業，111 Concept Store 在胡志明市",
+     "status": "選項"
+    },
+    {
+     "time": "晚上",
+     "type": "餐飲",
+     "title": "晚餐",
+     "note": "候選：Chả Cá Thăng Long（6B Đường Thành）鱧魚鍋，米其林必比登，每天 10:00–22:00，最後點餐約 21:15，每人約 18–25 萬盾",
+     "status": "未訂",
+     "placeId": "cha-ca-thang-long"
+    },
+    {
+     "time": "19:20",
+     "type": "景點",
+     "title": "火車街",
+     "note": "19:20 到｜咖啡店 2025/2 貼的時刻表：晚上南段（Lê Duẩn–Khâm Thiên）19:10、19:50，北段（Phùng Hưng–Trần Phú）平日 19:50，應該趕得上 19:50 那班｜2025/12/15 起站在鐵軌上會被罰款，現場被要求離開就離開｜咖啡店多半要點一杯飲料，約 2.5–6 萬盾（12/14 查）",
+     "status": "選項",
+     "placeId": "train-street"
     }
    ]
   },
@@ -345,11 +374,12 @@
      "status": "未訂"
     },
     {
-     "time": "早上",
+     "time": "",
      "type": "景點",
-     "title": "逛街買禮物",
-     "note": "晚上交換禮物用；候選店家看附近推薦的逛街",
-     "status": "選項"
+     "title": "看火車？",
+     "note": "",
+     "status": "選項",
+     "placeId": "train-street"
     },
     {
      "time": "12:00",
@@ -368,12 +398,11 @@
      "placeId": "old-quarter"
     },
     {
-     "time": "19:00",
-     "type": "景點",
-     "title": "火車街",
-     "note": "19:00 抵達｜火車時間出發前再確認，可能和彌撒衝突（12/13 查過：下午約 15:15–15:30 一班，其他多在 18:00 後，今年 2 月起減班）",
-     "status": "選項",
-     "placeId": "train-street"
+     "time": "下午",
+     "type": "其他",
+     "title": "Orient Spa",
+     "note": "113 P. Hàng Bông, Hoàn Kiếm",
+     "status": "選項"
     },
     {
      "time": "晚上",
@@ -386,14 +415,21 @@
      "time": "晚上",
      "type": "景點",
      "title": "聖若瑟大教堂 平安夜彌撒",
-     "note": "群組 Doc 排 19:00，近一點再查彌撒時間表｜人很多，提早到、不要騎車",
+     "note": "群組 Doc 排 19:00｜今年的彌撒時間表還沒公布；去年平安夜是 18:00（法語）、19:30、22:30｜18:30 起教堂一帶就塞車，23:00 後幾乎沒位置，小心扒手、不要騎車（12/14 查）",
      "status": "選項",
      "placeId": "st-joseph"
     },
     {
      "time": "晚上",
      "type": "其他",
-     "title": "交換禮物",
+     "title": "買吃的喝的",
+     "note": "",
+     "status": "選項"
+    },
+    {
+     "time": "晚上",
+     "type": "其他",
+     "title": "交換禮物（機場討論遊戲機制）",
      "note": "回住宿進行，可以買炒泡麵回住宿吃",
      "status": "固定"
     }
@@ -461,11 +497,34 @@
      "placeId": "pho-10"
     },
     {
+     "time": "下午",
+     "type": "景點",
+     "title": "三十六古街",
+     "note": "市場巷弄，古街很多條，時間留寬一點",
+     "status": "選項",
+     "placeId": "old-quarter"
+    },
+    {
+     "time": "",
+     "type": "景點",
+     "title": "同春市場 Đồng Xuân Market",
+     "note": "咖啡、巧克力、糖果比較便宜｜每天約 06:00–18:00，多數攤位只收現金，帶小鈔",
+     "status": "選項",
+     "placeId": "dong-xuan"
+    },
+    {
      "time": "晚上",
      "type": "餐飲",
      "title": "晚餐",
      "note": "想吃米其林：Gia（至少 NT$5,000）、T.U.N.G dining（約 NT$4,000），都要先訂位",
      "status": "未訂"
+    },
+    {
+     "time": "",
+     "type": "景點",
+     "title": "觀光巴士",
+     "note": "紅色雙層 Hanoi City Tour｜每天 09:00–17:00，約 30 分一班，繞一圈約 90 分，可以隨上隨下｜還劍湖北邊上車，售票處在 Đông Kinh Nghĩa Thục 廣場噴水池旁｜沿途有昇龍皇城、鎮國寺、陵寢、文廟、火爐監獄、大教堂、歌劇院｜4 小時票 30 萬盾、24 小時 45 萬盾／人（12/14 查）",
+     "status": "選項"
     }
    ]
   },
@@ -487,7 +546,7 @@
      "time": "",
      "type": "餐飲",
      "title": "椰子咖啡：Cộng Cà Phê（Cau Go 店）",
-     "note": "116 P. Cầu Gỗ, Hoàn Kiếm",
+     "note": "116 P. Cầu Gỗ｜每天 07:30–23:00（12/14 查）",
      "status": "選項",
      "placeId": "cong-caphe"
     },
@@ -495,7 +554,7 @@
      "time": "",
      "type": "餐飲",
      "title": "蛋咖啡：Café Giảng",
-     "note": "39 P. Nguyễn Hữu Huân, Hoàn Kiếm",
+     "note": "39 P. Nguyễn Hữu Huân｜每天 07:00–22:30（12/14 查）",
      "status": "選項",
      "placeId": "cafe-giang"
     },
@@ -503,52 +562,55 @@
      "time": "",
      "type": "餐飲",
      "title": "潮潮咖啡廳：GAD8 COFFEE & STUDIO",
-     "note": "",
-     "status": "選項"
+     "note": "5 Ngõ 50 Đào Duy Từ｜每天 08:00–19:00，可刷卡（12/14 查）",
+     "status": "選項",
+     "placeId": "gad8"
     },
     {
      "time": "",
      "type": "餐飲",
      "title": "越南甜點：Chè Lộc Tài",
-     "note": "76 P. Cửa Đông, Hoàn Kiếm｜11:00–22:30，只收現金",
+     "note": "76 Hàng Điếu（叫車輸入這個，Cửa Đông 是坊名）｜11:00–22:30，只收現金",
      "status": "選項",
      "placeId": "che-loc-tai"
     },
     {
      "time": "中午",
      "type": "餐飲",
-     "title": "午餐：米其林推薦越南料理",
-     "note": "店名待補",
-     "status": "未訂"
+     "title": "午餐：鱧魚鍋",
+     "note": "候選：Chả Cá Thăng Long（6B Đường Thành），米其林必比登，每天 10:00–22:00，每人約 18–25 萬盾，12:00 用餐建議先訂位｜或元祖店 Chả Cá Lã Vọng（14 Chả Cá），午餐 11:30–13:30，每人約 35 萬盾",
+     "status": "未訂",
+     "placeId": "cha-ca-thang-long"
+    },
+    {
+     "time": "13:00–16:30",
+     "type": "景點",
+     "title": "越南軍事歷史博物館",
+     "note": "08:00–11:30、13:00–16:30，中午休館，週一、五休，週六有開｜門票 4 萬盾｜有部落格寫下午 13:30 才開，13:30 到最保險｜在老城區西邊約 10 公里，要叫車（12/14 查證）",
+     "status": "選項",
+     "placeId": "military-museum"
     },
     {
      "time": "下午",
-     "type": "景點",
-     "title": "三十六古街",
-     "note": "市場巷弄，古街很多條，時間留寬一點",
-     "status": "選項",
-     "placeId": "old-quarter"
-    },
-    {
-     "time": "",
-     "type": "景點",
-     "title": "同春市場 Đồng Xuân Market",
-     "note": "咖啡、巧克力、糖果比較便宜",
+     "type": "其他",
+     "title": "超市採購（可刪）",
+     "note": "看大家需求：Lotte Mart 07:30–22:00；GO! Thăng Long 08:00–22:00",
      "status": "選項"
     },
     {
      "time": "晚上",
      "type": "餐飲",
-     "title": "晚餐",
-     "note": "",
+     "title": "晚餐＠老城區週末夜市",
+     "note": "週五、六、日晚上｜從還劍湖北邊 Hàng Đào 一路到同春市場，約 2 公里｜約 18:00 開始擺攤到午夜，19:30–22:00 最熱鬧｜還劍湖步行街週五 19:00 到週日 24:00 封街｜人很多，包包背前面（12/14 查證）",
      "status": "未訂"
     },
     {
      "time": "晚上",
      "type": "其他",
-     "title": "超市採購",
-     "note": "看大家需求：Lotte Mart 07:30–22:00；GO! Thăng Long 08:00–22:00",
-     "status": "選項"
+     "title": "爵士酒吧：Long Waits Jazz Club",
+     "note": "5 P. Nguyễn Quang Bích，巷子裡民宅 2 樓｜每天 19:00–24:00｜每週有一場完整演奏一張經典爵士專輯，週四晚上 open stage 免費｜演出時間和門票每週不同，看官網節目表、建議先訂位（12/14 查證）",
+     "status": "選項",
+     "placeId": "long-waits"
     },
     {
      "time": "晚上",
@@ -570,8 +632,15 @@
      "time": "清晨",
      "type": "交通",
      "title": "住宿 → 內排機場",
-     "note": "Grab 約 40–60 分，20–30 萬盾／車｜群組 Doc：4:50 起床出發，約 5:35 到機場｜07:35 起飛，出門時間照報到截止時間往回推",
+     "note": "Grab 約 40–60 分，20–30 萬盾／車｜4:50 起床出發，約 5:35 到機場｜07:35 起飛，出門時間照報到截止時間往回推",
      "status": "固定"
+    },
+    {
+     "time": "出發前",
+     "type": "其他",
+     "title": "機場貴賓室",
+     "note": "過海關 X 光後右轉，往 21 號登機門方向，紀念品店正對面的手扶梯上去｜裡面的雞肉河粉和鹽咖啡很好喝",
+     "status": "已含"
     },
     {
      "time": "出發前",
@@ -733,7 +802,7 @@
     "mon-sun": "08:00-11:00,14:00-17:00"
    },
    "price": "免費",
-   "intro": "平安夜彌撒時間待查。",
+   "intro": "平安夜人潮很多，今年彌撒時間表還沒公布（去年是 18:00、19:30、22:30）。",
    "recommendedBy": "潘",
    "links": [],
    "area": "河內老城區"
@@ -747,7 +816,7 @@
    "lng": 105.8426,
    "hours": {},
    "price": "",
-   "intro": "火車通過時間待確認。",
+   "intro": "12/23 晚上去。晚上約 19:10、19:50 有車（2025 年咖啡店時刻表），在鐵軌上站立會被罰款。",
    "recommendedBy": "淳",
    "links": [],
    "area": "河內老城區"
@@ -822,21 +891,21 @@
   },
   {
    "id": "pizza-4ps",
-   "name": "Pizza 4P's（Lotte Center）",
-   "nameLocal": "Pizza 4P's",
+   "name": "Pizza 4P's（Hoàng Thành）",
+   "nameLocal": "114 Mai Hắc Đế, Hai Bà Trưng",
    "category": "小吃",
-   "lat": 21.0323,
-   "lng": 105.813,
+   "lat": 21.0114871,
+   "lng": 105.8507596,
    "hours": {
-    "mon-sun": "10:00-22:00"
+    "mon-sun": "11:00-22:00"
    },
    "price": "",
-   "intro": "分店很多。群組 Doc 寫訂在 Lotte Center 這家（54 Liễu Giai 的 Lotte Center 1、2 樓）。",
+   "intro": "分店很多，12/19 訂的是 Hoàng Thành Tower 1、2 樓這家。最後點餐 21:30。",
    "recommendedBy": "姵",
    "links": [
-    "https://maps.app.goo.gl/K2exT92FSrkSDrCX8"
+    "https://pizza4ps.com/in/location/924"
    ],
-   "area": "Ba Đình（Lotte Center）"
+   "area": "Hai Bà Trưng"
   },
   {
    "id": "red-bean",
@@ -899,7 +968,7 @@
    "lat": 21.0318,
    "lng": 105.8527,
    "hours": {
-    "mon-sun": "07:00-23:00"
+    "mon-sun": "07:30-23:00"
    },
    "price": "",
    "intro": "椰子咖啡。",
@@ -915,7 +984,7 @@
    "lat": 21.0335,
    "lng": 105.854,
    "hours": {
-    "mon-sun": "07:00-22:00"
+    "mon-sun": "07:00-22:30"
    },
    "price": "",
    "intro": "蛋咖啡。",
@@ -926,15 +995,15 @@
   {
    "id": "che-loc-tai",
    "name": "Chè Lộc Tài",
-   "nameLocal": "76 P. Cửa Đông",
+   "nameLocal": "76 Hàng Điếu",
    "category": "小吃",
    "lat": 21.0333,
    "lng": 105.846,
    "hours": {
-    "mon-sun": "09:00-23:00"
+    "mon-sun": "11:00-22:30"
    },
    "price": "",
-   "intro": "越南甜點。",
+   "intro": "越南甜點，只收現金。",
    "recommendedBy": "",
    "links": [],
    "area": "河內老城區"
@@ -942,20 +1011,21 @@
   {
    "id": "raw-compound",
    "name": "THE RAW COMPOUND",
-   "nameLocal": "THE RAW COMPOUND",
+   "nameLocal": "180 Đê La Thành（170 Phòng 公寓）",
    "category": "逛街",
-   "lat": 21.018,
-   "lng": 105.845,
+   "lat": 21.0214,
+   "lng": 105.8274,
    "hours": {
-    "mon-sun": "09:00-21:00"
+    "mon-thu": "09:00-21:00",
+    "fri-sun": "09:00-22:00"
    },
    "price": "",
-   "intro": "集合多個設計師品牌，偏個性與潮流感。",
+   "intro": "集合多個設計師品牌，偏個性與潮流感。不在老城區，要叫車；地圖位置是大概的，導航請用下面的連結。",
    "recommendedBy": "姵",
    "links": [
     "https://maps.app.goo.gl/dBJdvMHG2UNdrtYDA"
    ],
-   "area": "河內老城區"
+   "area": "Ô Chợ Dừa（不在老城區）"
   },
   {
    "id": "objects-hanoi",
@@ -996,15 +1066,16 @@
   {
    "id": "maison-marou",
    "name": "Maison Marou Flagship",
-   "nameLocal": "Maison Marou",
+   "nameLocal": "91 P. Thợ Nhuộm",
    "category": "逛街",
    "lat": 21.0263,
    "lng": 105.8534,
    "hours": {
-    "mon-sun": "09:00-22:00"
+    "sun-thu": "09:00-22:00",
+    "fri-sat": "09:00-22:30"
    },
    "price": "",
-   "intro": "Marou 巧克力，伴手禮。",
+   "intro": "Marou 巧克力，伴手禮。地圖位置是大概的，導航請用下面的連結。",
    "recommendedBy": "姵",
    "links": [
     "https://maps.app.goo.gl/krkivwjSu6jp9Uz87"
@@ -1062,6 +1133,185 @@
    "recommendedBy": "潘",
    "links": [],
    "area": "棟多"
+  },
+  {
+   "id": "cha-ca-thang-long",
+   "name": "Chả Cá Thăng Long",
+   "nameLocal": "6B Đường Thành",
+   "category": "小吃",
+   "lat": 21.03304,
+   "lng": 105.84615,
+   "hours": {
+    "mon-sun": "10:00-22:00"
+   },
+   "price": "每人約 18–25 萬盾",
+   "intro": "鱧魚鍋（薑黃蒔蘿炒魚），米其林必比登。最後點餐約 21:15，中午尖峰建議先訂位。",
+   "recommendedBy": "",
+   "links": [
+    "https://maps.app.goo.gl/ZkH98Cr357fxh8Z19"
+   ],
+   "area": "河內老城區"
+  },
+  {
+   "id": "dong-xuan",
+   "name": "同春市場",
+   "nameLocal": "Chợ Đồng Xuân",
+   "category": "逛街",
+   "lat": 21.03816,
+   "lng": 105.85003,
+   "hours": {
+    "mon-sun": "06:00-18:00"
+   },
+   "price": "",
+   "intro": "咖啡、巧克力、糖果比較便宜。多數攤位只收現金，帶小鈔。週五到週日晚上旁邊有夜市。",
+   "recommendedBy": "",
+   "links": [
+    "https://maps.app.goo.gl/9wN4YTkVEAs5skFB9"
+   ],
+   "area": "河內老城區"
+  },
+  {
+   "id": "long-waits",
+   "name": "Long Waits Jazz Club",
+   "nameLocal": "5 P. Nguyễn Quang Bích",
+   "category": "景點",
+   "lat": 21.03251,
+   "lng": 105.84566,
+   "hours": {
+    "mon-sun": "19:00-24:00"
+   },
+   "price": "",
+   "intro": "巷子裡民宅 2 樓的爵士酒吧。每週有一場完整演奏一張經典爵士專輯，週四晚上 open stage 免費；建議看官網節目表並先訂位。",
+   "recommendedBy": "",
+   "links": [],
+   "area": "河內老城區"
+  },
+  {
+   "id": "gad8",
+   "name": "GAD8 Coffee & Studio",
+   "nameLocal": "5 Ngõ 50 Đào Duy Từ",
+   "category": "小吃",
+   "lat": 21.03549,
+   "lng": 105.85288,
+   "hours": {
+    "mon-sun": "08:00-19:00"
+   },
+   "price": "",
+   "intro": "潮潮咖啡廳，可刷卡。",
+   "recommendedBy": "",
+   "links": [
+    "https://maps.app.goo.gl/VSUAA8g3pxta6MZA8"
+   ],
+   "area": "河內老城區"
+  },
+  {
+   "id": "tranquil-nb",
+   "name": "Tranquil Books & Coffee（Nguyễn Biểu）",
+   "nameLocal": "18B Nguyễn Biểu",
+   "category": "小吃",
+   "lat": 21.04161,
+   "lng": 105.83998,
+   "hours": {
+    "mon-sun": "08:00-22:30"
+   },
+   "price": "",
+   "intro": "書店咖啡廳。有來源說只收現金。",
+   "recommendedBy": "姵",
+   "links": [
+    "https://maps.app.goo.gl/Zw2bc71WG8d9xCjx8"
+   ],
+   "area": "Ba Đình"
+  },
+  {
+   "id": "hanoi-shouten",
+   "name": "Hanoi Shouten",
+   "nameLocal": "160 Trấn Vũ",
+   "category": "逛街",
+   "lat": 21.04582,
+   "lng": 105.84016,
+   "hours": {
+    "mon-sun": "08:00-22:30"
+   },
+   "price": "",
+   "intro": "越南風情的精品選物，適合當禮物、居家擺飾。在西湖附近，另有其他分店。",
+   "recommendedBy": "",
+   "links": [
+    "https://www.google.com/maps/search/?api=1&query=Hanoi%20Shouten%20160%20Tr%E1%BA%A5n%20V%C5%A9%20Hanoi&query_place_id=ChIJFbukrUurNTERbdGP5qUJXdw"
+   ],
+   "area": "Ba Đình（西湖附近）"
+  },
+  {
+   "id": "collective-memory",
+   "name": "Collective Memory",
+   "nameLocal": "12 P. Nhà Chung",
+   "category": "逛街",
+   "lat": 21.02837,
+   "lng": 105.84964,
+   "hours": {
+    "mon-sun": "10:00-18:30"
+   },
+   "price": "",
+   "intro": "越南設計品牌選物：香氛、海報、包包和手作小物，很多來自社會企業。在大教堂旁，可刷卡。",
+   "recommendedBy": "",
+   "links": [
+    "https://www.google.com/maps/search/?api=1&query=Collective%20Memory%20Hanoi&query_place_id=ChIJJWBrAZWrNTERRRom9ZKVAzE"
+   ],
+   "area": "河內老城區"
+  },
+  {
+   "id": "tanmy",
+   "name": "Tanmy Design（Tân Mỹ 刺繡）",
+   "nameLocal": "61 P. Hàng Gai",
+   "category": "逛街",
+   "lat": 21.03197,
+   "lng": 105.85023,
+   "hours": {
+    "mon-sun": "08:30-20:00"
+   },
+   "price": "",
+   "intro": "1969 年創立的手工刺繡老店，老店 66 Hàng Gai 在對面。",
+   "recommendedBy": "",
+   "links": [
+    "https://www.google.com/maps/search/?api=1&query=T%C3%A2n%20M%E1%BB%B9%20Embroidery%20Hanoi&query_place_id=ChIJdbpWo7GrNTERxfPkd5Rb0EI"
+   ],
+   "area": "河內老城區"
+  },
+  {
+   "id": "tiredcity",
+   "name": "TiredCity",
+   "nameLocal": "37 Ngõ Hàng Hành",
+   "category": "逛街",
+   "lat": 21.0312,
+   "lng": 105.85011,
+   "hours": {
+    "mon-sun": "08:30-22:30"
+   },
+   "price": "",
+   "intro": "越南插畫設計品牌，把街景和生活做成衣服、海報和小物。",
+   "recommendedBy": "",
+   "links": [
+    "https://www.google.com/maps/search/?api=1&query=TiredCity%2037%20H%C3%A0ng%20H%C3%A0nh%20Hanoi&query_place_id=ChIJ_yki17-rNTERNj5eCYYeUuQ"
+   ],
+   "area": "河內老城區"
+  },
+  {
+   "id": "an-store",
+   "name": "aN store",
+   "nameLocal": "8 P. Lý Đạo Thành",
+   "category": "逛街",
+   "lat": 21.02541,
+   "lng": 105.85723,
+   "hours": {
+    "mon": "10:00-16:00",
+    "tue-sun": "09:00-20:00"
+   },
+   "price": "",
+   "intro": "原創設計服飾、陶器和皮革配件。",
+   "recommendedBy": "",
+   "links": [
+    "https://www.google.com/maps/search/?api=1&query=aN%20Store%20Hanoi&query_place_id=ChIJFxqn6-urNTERmZr3BuojLBc"
+   ],
+   "area": "法國區"
   }
  ],
  "history": [
