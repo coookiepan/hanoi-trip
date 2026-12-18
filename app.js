@@ -433,6 +433,40 @@
     if (e.key === 'Escape' && /^#\/guide\/./.test(location.hash)) location.hash = '#/guide';
   });
 
+  // ---------- 導航、叫 Grab ----------
+  // 目的地用「店名＋地址」文字給 Google Maps 找，座標粗估的店也不會導錯；
+  // Grab 用座標下車點，再帶地址文字。iPhone 主畫面 app 裡的外部網址不會自動跳到 App，
+  // 所以直接開 App 的網址（grab://、comgooglemaps://），1.5 秒沒離開畫面才改開網頁版。
+  var IS_IOS = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  function plainText(s) {
+    return String(s || '').replace(/（[^）]*）|\([^)]*\)/g, ' ').replace(/[\u3000-\u9fff\uff00-\uffef]+/g, ' ').replace(/\s+/g, ' ').trim();
+  }
+  function navLinks(p) {
+    var city = /寧平/.test(p.area || '') ? 'Ninh Bình' : 'Hà Nội';
+    var parts = [plainText(p.name), plainText(p.nameLocal)].filter(Boolean);
+    if (parts.length === 2 && parts[1].toLowerCase().indexOf(parts[0].toLowerCase()) >= 0) parts.shift();
+    var text = parts.concat(city, 'Việt Nam').join(', ');
+    var dp = 'grab://open?screenType=BOOKING&dropOffLatitude=' + p.lat + '&dropOffLongitude=' + p.lng + '&dropOffAddress=' + encodeURIComponent(text);
+    return {
+      mapsWeb: 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(text),
+      mapsApp: 'comgooglemaps://?daddr=' + encodeURIComponent(text),
+      grabApp: dp,
+      grabWeb: 'https://grab.onelink.me/2695613898?pid=inappsharing&c=' + encodeURIComponent(plainText(p.name) || 'place') + '&is_retargeting=true&af_force_deeplink=true&af_dp=' + encodeURIComponent(dp)
+    };
+  }
+  function openApp(appUrl, webUrl) {
+    var timer = setTimeout(function () { if (!document.hidden) window.location.href = webUrl; }, 1500);
+    function onHide() { if (document.hidden) { clearTimeout(timer); document.removeEventListener('visibilitychange', onHide); } }
+    document.addEventListener('visibilitychange', onHide);
+    window.location.href = appUrl;
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[data-app]');
+    if (!a) return;
+    e.preventDefault();
+    openApp(a.getAttribute('data-app'), a.getAttribute('href'));
+  });
+
   function renderPlace(id) {
     var p = place(id);
     if (!p) { view.innerHTML = '<p class="loading">找不到這個地點</p>'; return setTitle('地點', true); }
@@ -441,8 +475,7 @@
     var hours = p.hours && Object.keys(p.hours).length ? Object.keys(p.hours).map(function (k) { return k + '：' + p.hours[k]; }).join('<br>') : '待補';
     var days = DATA.days.filter(function (d) { return d.items.some(function (i) { return i.placeId === p.id; }); });
     var eras = DATA.history.filter(function (e) { return (e.sites || []).some(function (s) { return s.placeId === p.id; }); });
-    var maps = 'https://www.google.com/maps/dir/?api=1&destination=' + p.lat + ',' + p.lng;
-    var grab = 'https://grab.onelink.me/2695613898?pid=inappsharing&c=' + encodeURIComponent(p.name) + '&is_retargeting=true&af_dp=grab%3A%2F%2Fopen%3FscreenType%3DBOOKING%26dropOffLatitude%3D' + p.lat + '%26dropOffLongitude%3D' + p.lng;
+    var nav = navLinks(p);
     view.innerHTML = h`
       <div class="place-hero">
         <h2>${esc(p.name)}</h2>
@@ -456,8 +489,8 @@
         ${days.length ? '<div class="meta" style="margin-top:8px">排在：' + days.map(function (d) { return h`<a class="badge s-固定" href="#/itinerary/${d.day}">DAY ${d.day} ${d.date}</a>`; }).join(' ') + '</div>' : ''}
         ${eras.length ? '<div class="meta" style="margin-top:8px">歷史：' + eras.map(function (e) { return h`<a class="badge s-選項" href="#/history/${e.id}">${esc(e.era)}</a>`; }).join(' ') + '</div>' : ''}
         <div class="btnrow">
-          <a class="btn lime" href="${maps}" target="_blank" rel="noopener">Google Maps 導航</a>
-          <a class="btn purple" href="${grab}" target="_blank" rel="noopener">叫 Grab</a>
+          <a class="btn lime" href="${esc(nav.mapsWeb)}" target="_blank" rel="noopener"${IS_IOS ? h` data-app="${esc(nav.mapsApp)}"` : ''}>Google Maps 導航</a>
+          <a class="btn purple" href="${esc(nav.grabWeb)}" target="_blank" rel="noopener" data-app="${esc(nav.grabApp)}">叫 Grab</a>
         </div>
         ${p.links && p.links.length ? '<div class="linklist" style="margin-top:12px">' + p.links.map(function (u) { return h`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u)}</a>`; }).join('') + '</div>' : ''}
       </div>`;
