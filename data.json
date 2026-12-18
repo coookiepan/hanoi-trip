@@ -816,7 +816,7 @@
    "lng": 105.8426,
    "hours": {},
    "price": "",
-   "intro": "12/23 晚上去。晚上約 19:10、19:50 有車（2025 年咖啡店時刻表），在鐵軌上站立會被罰款。",
+   "intro": "12/23 晚上去。南段（Lê Duẩn 這邊）火車大約 18:00、19:10、19:50、21:00，建議 18:45 前坐進咖啡館。2026/5/15 起站在、坐在或走在鐵軌上罰 30–50 萬盾，咖啡館座位不算。候選咖啡館：Hanoi 1990s、65 Railway Coffee、Hanoi Train Track Cafe。",
    "recommendedBy": "淳",
    "links": [],
    "area": "河內老城區"
@@ -988,7 +988,7 @@
    },
    "price": "",
    "intro": "蛋咖啡。",
-   "recommendedBy": "",
+   "recommendedBy": "淳、璇",
    "links": [],
    "area": "河內老城區"
   },
@@ -1003,8 +1003,8 @@
     "mon-sun": "11:00-22:30"
    },
    "price": "",
-   "intro": "越南甜點，只收現金。",
-   "recommendedBy": "",
+   "intro": "越式甜湯，約 26 種，只收現金。行程表地址寫 76 P. Cửa Đông，是同一個地方（舊坊名）。",
+   "recommendedBy": "潘、淳",
    "links": [],
    "area": "河內老城區"
   },
@@ -1181,8 +1181,8 @@
     "mon-sun": "19:00-24:00"
    },
    "price": "",
-   "intro": "巷子裡民宅 2 樓的爵士酒吧。每週有一場完整演奏一張經典爵士專輯，週四晚上 open stage 免費；建議看官網節目表並先訂位。",
-   "recommendedBy": "",
+   "intro": "巷子裡民宅 2 樓的爵士酒吧。每週有一場完整演奏一張經典爵士專輯，週四晚上 open stage 免費；建議看官網節目表並先訂位。 21:00 開始演，入場約 25 萬盾／人。",
+   "recommendedBy": "薇",
    "links": [],
    "area": "河內老城區"
   },
@@ -1312,6 +1312,445 @@
     "https://www.google.com/maps/search/?api=1&query=aN%20Store%20Hanoi&query_place_id=ChIJFxqn6-urNTERmZr3BuojLBc"
    ],
    "area": "法國區"
+  },
+  {
+   "id": "oliva",
+   "name": "Oliva（巴勒斯坦清真菜）",
+   "nameLocal": "7 P. Hàng Buồm",
+   "category": "小吃",
+   "lat": 21.0365,
+   "lng": 105.8515,
+   "hours": {
+    "mon-sun": "14:00-23:00"
+   },
+   "price": "主菜約 9–19 萬盾",
+   "intro": "巴勒斯坦清真菜，倒扣飯 maqluba、鷹嘴豆泥、沙威瑪。下午 2 點才開，可刷卡。座標是粗估。",
+   "recommendedBy": "薇",
+   "links": [
+    "https://maps.app.goo.gl/i4H3fT6u9ghxVZcz8"
+   ],
+   "area": "河內老城區"
+  },
+  {
+   "id": "tam-vi",
+   "name": "Tầm Vị",
+   "nameLocal": "4B Yên Thế",
+   "category": "小吃",
+   "lat": 21.0290282,
+   "lng": 105.8394747,
+   "hours": {
+    "mon-sun": "11:00-14:30,17:00-21:50"
+   },
+   "price": "每人約 30–50 萬盾",
+   "intro": "北越家常菜，2026 米其林一星，木造老宅。建議先訂位，可刷卡。",
+   "recommendedBy": "姵、潘",
+   "links": [
+    "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/tam-vi"
+   ],
+   "area": "文廟附近"
+  },
+  {
+   "id": "hong-hoai",
+   "name": "Hong Hoai's Restaurant",
+   "nameLocal": "20 P. Hàng Bồ",
+   "category": "小吃",
+   "lat": 21.033844,
+   "lng": 105.847472,
+   "hours": {
+    "mon-sun": "10:00-23:00"
+   },
+   "price": "每人約 10–25 萬盾",
+   "intro": "家庭經營越南菜，煎餅 bánh xèo、河粉、春捲。可刷卡。",
+   "recommendedBy": "潘",
+   "links": [
+    "https://www.threads.com/@get_oil_foodie/post/Dg_UaLXGdJt"
+   ],
+   "area": "河內老城區"
+  },
+  {
+   "id": "hanoi-garden",
+   "name": "Hanoi Garden Restaurant",
+   "nameLocal": "36 P. Hàng Mành",
+   "category": "小吃",
+   "lat": 21.031516,
+   "lng": 105.848364,
+   "hours": {
+    "mon-sun": "11:00-14:00,17:00-22:00"
+   },
+   "price": "每人約 30–50 萬盾",
+   "intro": "1998 年開的庭院老宅越南菜，米其林入選。烤鴨、大蝦、火鍋。可刷卡。",
+   "recommendedBy": "潘",
+   "links": [
+    "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/hanoi-garden"
+   ],
+   "area": "河內老城區"
+  },
+  {
+   "id": "tungs-kitchen",
+   "name": "Tung's Kitchen",
+   "nameLocal": "2 P. Hàng Bông",
+   "category": "小吃",
+   "lat": 21.031336,
+   "lng": 105.848972,
+   "hours": {
+    "mon-sun": "10:00-22:30"
+   },
+   "price": "每人約 7.5–20 萬盾",
+   "intro": "平價越南小館兼烹飪教室，河粉、春捲、南部牛肉拌麵。和米其林的 T.U.N.G dining 是不同家。",
+   "recommendedBy": "淳",
+   "links": [
+    "https://www.threads.com/@nt7114/post/DeETIh-mnp9"
+   ],
+   "area": "河內老城區"
+  },
+  {
+   "id": "pho-inn",
+   "name": "PHỞ INN",
+   "nameLocal": "2C P. Thái Phiên",
+   "category": "小吃",
+   "lat": 21.010707,
+   "lng": 105.851043,
+   "hours": {
+    "mon-sun": "06:30-21:30"
+   },
+   "price": "一碗約 6–12 萬盾",
+   "intro": "牛肉河粉，份量大。在老城區南邊約 2.5 公里，離 12/19 的 Pizza 4P's 很近。",
+   "recommendedBy": "淳",
+   "links": [
+    "https://www.threads.com/@nt7114/post/DeETIh-mnp9"
+   ],
+   "area": "Hai Bà Trưng"
+  },
+  {
+   "id": "bun-cha-huong-lien",
+   "name": "Bún Chả Hương Liên（歐巴馬烤肉米線）",
+   "nameLocal": "24 P. Lê Văn Hưu",
+   "category": "小吃",
+   "lat": 21.0180886,
+   "lng": 105.8538623,
+   "hours": {
+    "mon-sun": "08:00-20:00"
+   },
+   "price": "烤肉米線 5–7 萬盾",
+   "intro": "歐巴馬吃過的烤肉米線，米其林入選。只收現金，09:00–10:30、14:00–17:00 人少。",
+   "recommendedBy": "潘",
+   "links": [
+    "https://www.instagram.com/reel/Dddvu5zyVNM/"
+   ],
+   "area": "Hai Bà Trưng"
+  },
+  {
+   "id": "bun-cha-74",
+   "name": "Bún Chả 74 Hàng Quạt（巷弄烤肉米線）",
+   "nameLocal": "Ngõ 74 P. Hàng Quạt",
+   "category": "小吃",
+   "lat": 21.0322,
+   "lng": 105.849,
+   "hours": {
+    "mon-sun": "10:00-14:00"
+   },
+   "price": "一份約 4–5 萬盾",
+   "intro": "死巷裡的老字號烤肉米線，只做午餐、賣完就收，12:30 前去。座標是粗估。",
+   "recommendedBy": "潘",
+   "links": [
+    "https://www.threads.com/@get_oil_foodie/post/Dg_UaLXGdJt"
+   ],
+   "area": "河內老城區"
+  },
+  {
+   "id": "banh-mi-25",
+   "name": "Bánh Mì 25",
+   "nameLocal": "25 P. Hàng Cá",
+   "category": "小吃",
+   "lat": 21.036025,
+   "lng": 105.848642,
+   "hours": {
+    "mon-sat": "07:00-21:00",
+    "sun": "07:00-19:00"
+   },
+   "price": "一個約 3–4.5 萬盾",
+   "intro": "老城區人氣法國麵包，座位區在對面 30 號。帶小鈔。",
+   "recommendedBy": "姵、潘、璇",
+   "links": [
+    "https://www.instagram.com/reel/DZguh7QTZ2z/"
+   ],
+   "area": "河內老城區"
+  },
+  {
+   "id": "banh-mi-mama",
+   "name": "Bánh Mì Mama",
+   "nameLocal": "54 P. Lý Quốc Sư",
+   "category": "小吃",
+   "lat": 21.029267,
+   "lng": 105.849293,
+   "hours": {
+    "mon-sun": "08:00-19:00"
+   },
+   "price": "一個約 2–3.5 萬盾",
+   "intro": "大教堂旁的排隊法國麵包，抽號碼牌外帶。帶現金。",
+   "recommendedBy": "淳",
+   "links": [
+    "https://www.threads.com/@nt7114/post/DeETIh-mnp9"
+   ],
+   "area": "河內老城區"
+  },
+  {
+   "id": "kem-caramen",
+   "name": "Kem Caramen Dương Hoa（焦糖布丁）",
+   "nameLocal": "29 P. Hàng Than",
+   "category": "小吃",
+   "lat": 21.0425,
+   "lng": 105.846,
+   "hours": {
+    "mon-sun": "10:30-23:30"
+   },
+   "price": "布丁約 8 千盾",
+   "intro": "老牌焦糖布丁冰店，椰子冰淇淋。座標是粗估。",
+   "recommendedBy": "淳",
+   "links": [
+    "https://www.threads.com/@nt7114/post/DeETIh-mnp9"
+   ],
+   "area": "Ba Đình"
+  },
+  {
+   "id": "mbakes",
+   "name": "MBAKES Crepe",
+   "nameLocal": "11 P. Đinh Tiên Hoàng",
+   "category": "小吃",
+   "lat": 21.032009,
+   "lng": 105.852128,
+   "hours": {},
+   "price": "",
+   "intro": "還劍湖畔的可麗餅攤，甜鹹都有，坐小椅子看湖。",
+   "recommendedBy": "潘",
+   "links": [
+    "https://www.threads.com/@get_oil_foodie/post/Dg_UaLXGdJt"
+   ],
+   "area": "還劍湖"
+  },
+  {
+   "id": "phuc-long",
+   "name": "Phúc Long（奶茶）",
+   "nameLocal": "87 P. Đinh Tiên Hoàng",
+   "category": "小吃",
+   "lat": 21.0268,
+   "lng": 105.8534,
+   "hours": {},
+   "price": "一杯約 4.5–7.5 萬盾",
+   "intro": "越南連鎖茶飲，奶茶、水果茶。湖畔這家 2026/8 開，另有老城區旗艦店 82 Hàng Điếu。",
+   "recommendedBy": "潘",
+   "links": [
+    "https://www.threads.com/@get_oil_foodie/post/Dg_UaLXGdJt"
+   ],
+   "area": "還劍湖"
+  },
+  {
+   "id": "cong-nha-tho",
+   "name": "Cộng Cà Phê（Nhà Thờ 大教堂店）",
+   "nameLocal": "27 P. Nhà Thờ",
+   "category": "小吃",
+   "lat": 21.029,
+   "lng": 105.8495,
+   "hours": {
+    "mon-sun": "07:00-23:30"
+   },
+   "price": "",
+   "intro": "大教堂旁的 Cộng Cà Phê，椰子咖啡。座標是粗估。",
+   "recommendedBy": "潘",
+   "links": [
+    "https://www.threads.com/@get_oil_foodie/post/Dg_UaLXGdJt"
+   ],
+   "area": "河內老城區"
+  },
+  {
+   "id": "star-kitchen",
+   "name": "Star Kitchen（伴手禮）",
+   "nameLocal": "15B P. Đường Thành",
+   "category": "逛街",
+   "lat": 21.034,
+   "lng": 105.8467,
+   "hours": {
+    "mon-sun": "09:00-21:00"
+   },
+   "price": "",
+   "intro": "越南伴手禮零食，法國麵包脆餅、香蕉餅、蝦捲餅。座標是粗估。",
+   "recommendedBy": "姵",
+   "links": [
+    "https://www.instagram.com/reel/DZguh7QTZ2z/"
+   ],
+   "area": "河內老城區"
+  },
+  {
+   "id": "cafe-pho-co",
+   "name": "Café Phố Cổ（頂樓蛋咖啡）",
+   "nameLocal": "11 Hàng Gai",
+   "category": "小吃",
+   "lat": 21.03182,
+   "lng": 105.85114,
+   "hours": {
+    "mon-sun": "08:00-23:00"
+   },
+   "price": "",
+   "intro": "頂樓看還劍湖的老牌蛋咖啡。要穿過一樓服飾店，走到底爬樓梯上去。",
+   "recommendedBy": "姵",
+   "links": [
+    "https://www.instagram.com/reel/DZguh7QTZ2z/"
+   ],
+   "area": "還劍湖"
+  },
+  {
+   "id": "cafe-dinh",
+   "name": "Café Đinh（蛋咖啡）",
+   "nameLocal": "13 Đinh Tiên Hoàng",
+   "category": "小吃",
+   "lat": 21.032004,
+   "lng": 105.852169,
+   "hours": {
+    "mon-sun": "07:00-22:00"
+   },
+   "price": "蛋咖啡約 2.5–3 萬盾",
+   "intro": "Café Giảng 創辦人女兒開的蛋咖啡，二樓看得到還劍湖，便宜在地。",
+   "recommendedBy": "潘",
+   "links": [
+    "https://www.threads.com/@get_oil_foodie/post/Dg_UaLXGdJt"
+   ],
+   "area": "還劍湖"
+  },
+  {
+   "id": "serein",
+   "name": "Serein Cafe & Lounge",
+   "nameLocal": "16 Tập thể Ga Long Biên",
+   "category": "小吃",
+   "lat": 21.040002,
+   "lng": 105.850478,
+   "hours": {
+    "mon-sun": "08:00-23:00"
+   },
+   "price": "價位偏高",
+   "intro": "龍編站旁，陽台正對龍編橋，看火車過橋的景觀咖啡。",
+   "recommendedBy": "淳",
+   "links": [
+    "https://www.threads.com/@nt7114/post/DeETIh-mnp9"
+   ],
+   "area": "龍編橋"
+  },
+  {
+   "id": "hanoi-1990s",
+   "name": "Hanoi 1990s（火車街咖啡）",
+   "nameLocal": "210 Lê Duẩn 巷內鐵軌旁",
+   "category": "小吃",
+   "lat": 21.017209,
+   "lng": 105.841165,
+   "hours": {
+    "mon-sun": "08:00-22:30"
+   },
+   "price": "一杯約 3.5–7 萬盾",
+   "intro": "火車街南段的咖啡館，坐鐵軌邊看火車。帶現金，可用 WhatsApp 先訂位。",
+   "recommendedBy": "淳",
+   "links": [],
+   "area": "火車街"
+  },
+  {
+   "id": "railway-65",
+   "name": "65 Railway Coffee（火車街咖啡）",
+   "nameLocal": "65 Ngõ 224 Lê Duẩn",
+   "category": "小吃",
+   "lat": 21.017583,
+   "lng": 105.840885,
+   "hours": {
+    "mon-sun": "09:00-21:00"
+   },
+   "price": "",
+   "intro": "火車街南段的家庭式小咖啡館，矮凳配冰啤酒，座位就在鐵軌旁。",
+   "recommendedBy": "淳",
+   "links": [],
+   "area": "火車街"
+  },
+  {
+   "id": "train-track-cafe",
+   "name": "Hanoi Train Track Cafe（火車街）",
+   "nameLocal": "47 Ngõ 224 Lê Duẩn",
+   "category": "小吃",
+   "lat": 21.017944,
+   "lng": 105.84091,
+   "hours": {
+    "mon-sun": "11:00-20:00"
+   },
+   "price": "",
+   "intro": "火車街南段的咖啡兼酒吧，座位多、有餐點。可能 20:00 就關。",
+   "recommendedBy": "淳",
+   "links": [],
+   "area": "火車街"
+  },
+  {
+   "id": "puku",
+   "name": "Puku Cafe & Sports Bar",
+   "nameLocal": "16–18 Tống Duy Tân",
+   "category": "小吃",
+   "lat": 21.0294,
+   "lng": 105.8435,
+   "hours": {
+    "mon-sun": "00:00-24:00"
+   },
+   "price": "",
+   "intro": "24 小時的西式咖啡兼運動酒吧。離河內火車站約 600 公尺，座標是粗估。",
+   "recommendedBy": "薇",
+   "links": [
+    "https://vocus.cc/article/6a999c7ffd8978000139f560"
+   ],
+   "area": "火車站附近"
+  },
+  {
+   "id": "xofa",
+   "name": "Xofa Café & Bistro",
+   "nameLocal": "14 Tống Duy Tân",
+   "category": "小吃",
+   "lat": 21.029372,
+   "lng": 105.843547,
+   "hours": {
+    "mon-sun": "00:00-24:00"
+   },
+   "price": "",
+   "intro": "24 小時復古風咖啡館兼小酒館，在河內火車站附近。",
+   "recommendedBy": "薇",
+   "links": [
+    "https://vocus.cc/article/6a999c7ffd8978000139f560"
+   ],
+   "area": "火車站附近"
+  },
+  {
+   "id": "ta-hien",
+   "name": "Tạ Hiện 啤酒街",
+   "nameLocal": "Phố Tạ Hiện",
+   "category": "景點",
+   "lat": 21.034677,
+   "lng": 105.852333,
+   "hours": {
+    "mon-sun": "17:00-24:00"
+   },
+   "price": "生啤一杯 5 千–1.5 萬盾",
+   "intro": "老城區啤酒街，路邊小板凳喝生啤配烤肉，週五、六最熱鬧，24:00 收。",
+   "recommendedBy": "璇",
+   "links": [],
+   "area": "河內老城區"
+  },
+  {
+   "id": "pho-ga-nguyet",
+   "name": "Phở Gà Nguyệt",
+   "nameLocal": "5B P. Phủ Doãn",
+   "category": "小吃",
+   "lat": 21.0306,
+   "lng": 105.8486,
+   "hours": {
+    "mon-sun": "06:30-24:00"
+   },
+   "price": "",
+   "intro": "米其林雞肉河粉，點乾拌。只收現金。12/24 晚餐候選。座標是粗估。",
+   "recommendedBy": "",
+   "links": [
+    "https://maps.app.goo.gl/EoT6nX7ExPQmb8HB7"
+   ],
+   "area": "河內老城區"
   }
  ],
  "history": [
